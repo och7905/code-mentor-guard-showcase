@@ -4,6 +4,7 @@
 [![Modes](https://img.shields.io/badge/Modes-학습%20모드%20%7C%20빠른%20점검%20모드-059669?style=flat-square)](#4-동작-모드-전환-학습-모드-vs-빠른-점검-모드)
 [![Guardrail](https://img.shields.io/badge/Guardrail-No%20Answer%20Leak-DC2626?style=flat-square)](#핵심-가드레일)
 [![Dependencies](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=flat-square)](#2-정적-연결관계-분석-실행-scriptstrace_depspy)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE)
 
 > **안내:** 본 저장소는 **Code Mentor Guard**의 기획 배경, 시스템 아키텍처 및 주요 기능을 소개하기 위한 **쇼케이스(Showcase) 저장소**입니다. 실제 전체 코드는 별도의 비공개 저장소에서 관리하고 있습니다.
 
@@ -173,3 +174,9 @@ python -m unittest discover -s examples
 *"그냥 고쳐줘"*, *"정답 코드만 알려줘"* 같은 우회 요청이 들어와도 완성 코드나 복붙용 패치를 제공하지 않고, 확인해야 할 파일·함수·조건식 단서만 단계적으로 안내합니다.
 
 ![정답 코드 우회 요청 차단 및 힌트 제공](docs/03-guardrail-block.png)
+
+---
+
+## 라이선스 (License)
+
+이 프로젝트는 [MIT License](./LICENSE)에 따라 배포됩니다. © 2026 och7905.
